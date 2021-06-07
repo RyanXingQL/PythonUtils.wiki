@@ -1,14 +1,16 @@
 ## 1. Data-set
 
-### `DiskIODataset`
+### Select some images from the source directory
 
 We glob the source directory, sort image and cut off images (by setting `max_num` and `start_idx`) when defining data-set. Don't worry about the shuffling; it is done in data-loader.
 
-If you want to test all images, set `max_num=-1` and `start=0`.
+### Test all images
 
-### `create_dataloader`
+Set `max_num=-1` and `start=0`.
 
-Since we only support single-process testing with a batch size being one, we set the `batch_size` of test data-loader to be one.
+### Single-process data-loader with batch size being 1
+
+We set the `batch_size` of test data-loader to be one.
 
 As a result, the input test data is with (B=1, C, H, W) in default.
 
