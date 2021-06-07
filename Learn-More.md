@@ -6,6 +6,12 @@ We glob the source directory, sort image and cut off images (by setting `max_num
 
 If you want to test all images, set `max_num=-1` and `start=0`.
 
+### `create_dataloader`
+
+Since we only support single-process testing with a batch size being one, we set the `batch_size` of test data-loader to be one.
+
+As a result, the input test data is with (B=1, C, H, W) in default.
+
 ## 2. Algorithm
 
 This section is strongly associated with [PowerQE](https://github.com/RyanXingQL/PowerQE/wiki/Learn-More). If you want to know how to use it, check it.
